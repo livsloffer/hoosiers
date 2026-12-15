@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/CSVs-85-F3EDE1?style=for-the-badge&labelColor=990000" alt="85 CSVs">
 </p>
 
-<img src="assets/seasons.svg" alt="Season records: 2015 6–7, 2020 6–2, 2025 16–0, 2026 7–1 through Oct 24" width="100%">
+<img src="assets/seasons.svg" alt="Season records: 2015 6–7, 2020 6–2, 2025 16–0, 2026 11–2 through Dec 5" width="100%">
 
 Indiana football season stats for four seasons. The repo holds the original stat reports, a CSV for every table in them, and a page that compares the seasons side by side.
 
@@ -26,12 +26,12 @@ Indiana football season stats for four seasons. The repo holds the original stat
 
 | | 2015 | 2020 | 2025 | 2026* |
 |---|---|---|---|---|
-| **Passing** | Nate Sudfeld<br><sub>3,573 yds · 27 TD</sub> | Michael Penix Jr.<br><sub>1,645 yds · 14 TD</sub> | Fernando Mendoza<br><sub>3,535 yds · 41 TD</sub> | Josh Hoover<br><sub>1,741 yds · 18 TD</sub> |
-| **Rushing** | Jordan Howard<br><sub>1,213 yds · 9 TD</sub> | Stevie Scott III<br><sub>561 yds · 10 TD</sub> | Roman Hemby<br><sub>1,120 yds · 7 TD</sub> | Turbo Richard<br><sub>711 yds · 6 TD</sub> |
-| **Receiving** | Simmie Cobbs Jr.<br><sub>1,035 yds · 4 TD</sub> | Ty Fryfogle<br><sub>721 yds · 7 TD</sub> | Omar Cooper Jr.<br><sub>937 yds · 13 TD</sub> | Charlie Becker<br><sub>726 yds · 8 TD</sub> |
-| **Tackles** | Marcus Oliver<br><sub>112</sub> | Micah McFadden<br><sub>58</sub> | Rolijah Hardy<br><sub>102</sub> | Isaiah Jones<br><sub>59</sub> |
+| **Passing** | Nate Sudfeld<br><sub>3,573 yds · 27 TD</sub> | Michael Penix Jr.<br><sub>1,645 yds · 14 TD</sub> | Fernando Mendoza<br><sub>3,535 yds · 41 TD</sub> | Josh Hoover<br><sub>2,380 yds · 25 TD</sub> |
+| **Rushing** | Jordan Howard<br><sub>1,213 yds · 9 TD</sub> | Stevie Scott III<br><sub>561 yds · 10 TD</sub> | Roman Hemby<br><sub>1,120 yds · 7 TD</sub> | Lee Beebe Jr.<br><sub>1,012 yds · 5 TD</sub> |
+| **Receiving** | Simmie Cobbs Jr.<br><sub>1,035 yds · 4 TD</sub> | Ty Fryfogle<br><sub>721 yds · 7 TD</sub> | Omar Cooper Jr.<br><sub>937 yds · 13 TD</sub> | Charlie Becker<br><sub>1,293 yds · 14 TD</sub> |
+| **Tackles** | Marcus Oliver<br><sub>112</sub> | Micah McFadden<br><sub>58</sub> | Rolijah Hardy<br><sub>102</sub> | Isaiah Jones<br><sub>94</sub> |
 
-<sub>*2026 through Oct 24, 2026.</sub>
+<sub>*2026 through Dec 5, 2026.</sub>
 
 ## What's in the repo
 

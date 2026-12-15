@@ -148,7 +148,7 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
   <div class="wrap">
     <div class="eyebrow">Indiana Football · 2015 · 2020 · 2025 · 2026</div>
     <h1>Hoosiers by<br>the Numbers</h1>
-    <p class="lede">Four seasons side by side, from a 6–7 bowl team that allowed 37.6 points a game to a 16–0 season and a 2026 team at 7–1. Each chart compares Indiana with its opponents.</p>
+    <p class="lede">Four seasons side by side, from a 6–7 bowl team that allowed 37.6 points a game to a 16–0 season and a 2026 team at 11–2. Each chart compares Indiana with its opponents.</p>
   </div>
 </header>
 
@@ -191,7 +191,7 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
       <div class="table-wrap"><table id="leaders"></table></div>
     </section>
 
-    <footer>Source: Indiana season stat reports (2015 final, 2020 final, 2025 through Jan 19, 2026, 2026 through Oct 24, 2026), converted to CSV. This fan-made comparison is not an official Indiana University page.</footer>
+    <footer>Source: Indiana season stat reports (2015 final, 2020 final, 2025 through Jan 19, 2026, 2026 through Dec 5, 2026), converted to CSV. This fan-made comparison is not an official Indiana University page.</footer>
   </div>
 </main>
 <div class="tip" id="tip" hidden></div>
@@ -210,10 +210,10 @@ const SEASONS = {
     pf: 666, pa: 187, ypg: [452.0, 266.0], ypp: [6.8, 4.7], rush: [212.9, 77.2], pass: [239.1, 188.8],
     third: [[113,200],[62,206]], rztd: [[56,77],[10,27]], give: 8, take: 30, sacks: [46, 25], pen: [27.6, 34.9], top: ["33:29","26:30"],
     q: { ind: [142,198,188,138], opp: [47,46,37,57], ot: [0,0] } },
-  2026: { games: 8, rec: "7–1", conf: "4–1 Big Ten", note: "In progress · through Oct 24", live: true,
-    pf: 269, pa: 96, ypg: [419.6, 264.6], ypp: [7.0, 4.1], rush: [191.5, 73.1], pass: [228.1, 191.5],
-    third: [[41,94],[40,123]], rztd: [[21,30],[7,18]], give: 4, take: 8, sacks: [28, 11], pen: [33.1, 41.4], top: ["29:11","30:49"],
-    q: { ind: [52,78,58,74], opp: [13,13,30,40], ot: [7,0] } },
+  2026: { games: 13, rec: "11–2", conf: "7–2 Big Ten", note: "In progress · through Dec 5", live: true,
+    pf: 415, pa: 187, ypg: [410.8, 291.5], ypp: [6.8, 4.5], rush: [176.6, 94.3], pass: [234.2, 197.2],
+    third: [[57,154],[59,196]], rztd: [[29,49],[14,34]], give: 8, take: 17, sacks: [40, 22], pen: [36.8, 50.8], top: ["29:22","30:38"],
+    q: { ind: [83,108,95,115], opp: [40,34,33,77], ot: [14,3] } },
 };
 const YEARS = Object.keys(SEASONS);
 
@@ -221,31 +221,31 @@ const GAMES = {
   2015: [["Southern Illinois",48,47],["FIU",36,22],["WKU",38,35],["at Wake Forest",31,24],["#1 Ohio State",27,34],["at Penn State",7,29],["Rutgers",52,55],["at #7 Michigan State",26,52],["#10 Iowa",27,35],["#15 Michigan (OT)",41,48],["at Maryland",47,28],["at Purdue",54,36],["vs Duke (OT)",41,44]],
   2020: [["#7 Penn State (OT)",36,35],["at Rutgers",37,21],["#23 Michigan",38,21],["at Michigan State",24,0],["at #3 Ohio State",35,42],["Maryland",27,11],["at #18 Wisconsin",14,6],["vs Ole Miss",20,26]],
   2025: [["Old Dominion",27,14],["Kennesaw St.",56,9],["Indiana St.",73,0],["Illinois",63,10],["at Iowa",20,15],["at Oregon",30,20],["Michigan St.",38,13],["UCLA",56,6],["at Maryland",55,10],["at Penn St.",27,24],["Wisconsin",31,7],["at Purdue",56,3],["vs Ohio St.",13,10],["vs #9 Alabama",38,3],["vs Oregon",56,22],["vs #10 Miami (FL)",27,21]],
-  2026: [["North Texas",52,16],["Howard",55,0],["Western Ky.",38,0],["Northwestern",29,23],["at Rutgers",47,15],["at Nebraska",20,17],["Ohio St.",15,19],["at Michigan",13,6]],
+  2026: [["North Texas",52,16],["Howard",55,0],["Western Ky.",38,0],["Northwestern",29,23],["at Rutgers",47,15],["at Nebraska",20,17],["Ohio St.",15,19],["at Michigan",13,6],["Minnesota",23,16],["Southern California",27,13],["at Washington",24,27],["Purdue",41,14],["vs UCLA",31,21]],
 };
 
 const LEADERS = [
   ["Passing", {
     2015: ["Nate Sudfeld", "3,573 yds · 27 TD · 7 INT"], 2020: ["Michael Penix Jr.", "1,645 yds · 14 TD · 4 INT"],
-    2025: ["Fernando Mendoza", "3,535 yds · 41 TD · 72.0%"], 2026: ["Josh Hoover", "1,741 yds · 18 TD · 1 INT"] }],
+    2025: ["Fernando Mendoza", "3,535 yds · 41 TD · 72.0%"], 2026: ["Josh Hoover", "2,380 yds · 25 TD · 2 INT"] }],
   ["Rushing", {
     2015: ["Jordan Howard", "1,213 yds · 6.2 avg · 9 TD"], 2020: ["Stevie Scott III", "561 yds · 10 TD"],
-    2025: ["Roman Hemby", "1,120 yds · 4.9 avg · 7 TD"], 2026: ["Turbo Richard", "711 yds · 6.7 avg · 6 TD"] }],
+    2025: ["Roman Hemby", "1,120 yds · 4.9 avg · 7 TD"], 2026: ["Lee Beebe Jr.", "1,012 yds · 5.2 avg · 5 TD"] }],
   ["Receiving", {
     2015: ["Simmie Cobbs Jr.", "60 rec · 1,035 yds · 4 TD"], 2020: ["Ty Fryfogle", "37 rec · 721 yds · 7 TD"],
-    2025: ["Omar Cooper Jr.", "69 rec · 937 yds · 13 TD"], 2026: ["Charlie Becker", "42 rec · 726 yds · 8 TD"] }],
+    2025: ["Omar Cooper Jr.", "69 rec · 937 yds · 13 TD"], 2026: ["Charlie Becker", "67 rec · 1,293 yds · 14 TD"] }],
   ["Tackles", {
     2015: ["Marcus Oliver", "112 total"], 2020: ["Micah McFadden", "58 total"],
-    2025: ["Rolijah Hardy", "102 total · 15 TFL"], 2026: ["Isaiah Jones", "59 total"] }],
+    2025: ["Rolijah Hardy", "102 total · 15 TFL"], 2026: ["Isaiah Jones", "94 total"] }],
   ["Sacks", {
     2015: ["Nick Mangieri", "9.5 sacks"], 2020: ["Micah McFadden", "6.0 sacks"],
-    2025: ["Rolijah Hardy", "8.0 sacks"], 2026: ["Tobi Osunsanmi", "9.0 sacks"] }],
+    2025: ["Rolijah Hardy", "8.0 sacks"], 2026: ["Tobi Osunsanmi", "10.0 sacks"] }],
   ["Interceptions", {
     2015: ["Jonathan Crawford", "4 INT"], 2020: ["Jamar Johnson / Jaylin Williams", "4 INT each"],
-    2025: ["Louis Moore", "6 INT"], 2026: ["Amare Ferrell", "3 INT"] }],
+    2025: ["Louis Moore", "6 INT"], 2026: ["Amare Ferrell / Preston Zachman", "4 INT each"] }],
   ["Points", {
     2015: ["Griffin Oakes", "125 pts · 24/29 FG"], 2020: ["Stevie Scott III", "60 pts · 10 TD"],
-    2025: ["Nicolas Radicic", "141 pts · 18/19 FG"], 2026: ["Charlie Becker", "48 pts · 8 TD"] }],
+    2025: ["Nicolas Radicic", "141 pts · 18/19 FG"], 2026: ["Charlie Becker", "90 pts · 15 TD"] }],
 ];
 
 const pct = ([a, b]) => 100 * a / b;
